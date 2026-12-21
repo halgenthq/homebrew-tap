@@ -3,17 +3,17 @@
 class Halgent < Formula
   desc "Control layer between AI agents and the tools they use"
   homepage "https://halgent.com"
-  version "0.0.32"
+  version "0.0.33"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://dl.halgent.com/halgent/v0.0.32/halgent_0.0.32_darwin_arm64.tar.gz"
-      sha256 "2edb21d6df12889653ba83123f3587f22aad92a0734fde0af8201e696ed99967"
+      url "https://dl.halgent.com/halgent/v0.0.33/halgent_0.0.33_darwin_arm64.tar.gz"
+      sha256 "a095e925cc3e939d501ccebfe7dd1a08e12a6906194b9f052b2197c2cb1a58a1"
     end
     on_intel do
-      url "https://dl.halgent.com/halgent/v0.0.32/halgent_0.0.32_darwin_amd64.tar.gz"
-      sha256 "13c3645cc94ff9aad15f55ed4ecd93297b6dfd6b7fb76eb1730a2519eccb5b2a"
+      url "https://dl.halgent.com/halgent/v0.0.33/halgent_0.0.33_darwin_amd64.tar.gz"
+      sha256 "e0d4765e821e17e674aa3a2fe0256d71354b99e51b5dbcccd12ad300d8afc808"
     end
   end
 
@@ -21,12 +21,12 @@ class Halgent < Formula
     depends_on "socat"
 
     on_arm do
-      url "https://dl.halgent.com/halgent/v0.0.32/halgent_0.0.32_linux_arm64.tar.gz"
-      sha256 "6353eba300d1d9c920e8535357046529d7698ca8c8fa97d5f8ac666b70d1aa56"
+      url "https://dl.halgent.com/halgent/v0.0.33/halgent_0.0.33_linux_arm64.tar.gz"
+      sha256 "4772d65dc68dce7b4689f0e86ecc3f58f7430c1d027ee4be1132006c6f949360"
     end
     on_intel do
-      url "https://dl.halgent.com/halgent/v0.0.32/halgent_0.0.32_linux_amd64.tar.gz"
-      sha256 "aec50475ea82c2758a903afc1e3b3ee41d05f72c39b10f01cef19574141b988a"
+      url "https://dl.halgent.com/halgent/v0.0.33/halgent_0.0.33_linux_amd64.tar.gz"
+      sha256 "e434828f52715170abb5b6f6b8a2a8c0002948d9e52e916f69a230dc3b3cd9cf"
     end
   end
 
