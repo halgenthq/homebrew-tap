@@ -5,7 +5,7 @@ class Halgent < Formula
 
   desc "Control layer between AI agents and the tools they use"
   homepage "https://halgent.com"
-  version "0.0.47"
+  version "0.0.48"
   license :cannot_represent
 
   depends_on "node"
@@ -13,8 +13,8 @@ class Halgent < Formula
   # Dred runs on Apple Silicon only, where its eval ran: the pinned llama.cpp build and model come with halgent.
   on_macos do
     on_arm do
-      url "https://dl.halgent.com/halgent/v0.0.47/halgent_0.0.47_darwin_arm64.tar.gz"
-      sha256 "7f77a2ea69e2a9fa98527a0d4832c2ddc3c116b30843e3bb8930684a4257f358"
+      url "https://dl.halgent.com/halgent/v0.0.48/halgent_0.0.48_darwin_arm64.tar.gz"
+      sha256 "f4f63ce0d45a351a211b8811d339d7aec6975b0ecc792676b7d59056a0ad31d6"
 
       resource "llama" do
         url "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-macos-arm64.tar.gz"
@@ -30,8 +30,8 @@ class Halgent < Formula
       end
     end
     on_intel do
-      url "https://dl.halgent.com/halgent/v0.0.47/halgent_0.0.47_darwin_amd64.tar.gz"
-      sha256 "5c7029942ae4768b2d6a198aaf68bc2738224c0cc06cfe4ec3e6c092c7b774b8"
+      url "https://dl.halgent.com/halgent/v0.0.48/halgent_0.0.48_darwin_amd64.tar.gz"
+      sha256 "766d8ea16ec796317ec7fe345061445d99b2033c1aff15ec6f10bfaf5456d87f"
     end
   end
 
@@ -39,12 +39,12 @@ class Halgent < Formula
     depends_on "socat"
 
     on_arm do
-      url "https://dl.halgent.com/halgent/v0.0.47/halgent_0.0.47_linux_arm64.tar.gz"
-      sha256 "7e5809b0de560fb5ffc0261e14d192e0d0187ce19b76d336212eb6c97064c16a"
+      url "https://dl.halgent.com/halgent/v0.0.48/halgent_0.0.48_linux_arm64.tar.gz"
+      sha256 "51c2d14915998efe6000ad2e5ad8a5dcdf46d438a72cdab97f5676d825e014ca"
     end
     on_intel do
-      url "https://dl.halgent.com/halgent/v0.0.47/halgent_0.0.47_linux_amd64.tar.gz"
-      sha256 "e558e621bb7343427e8f082714747abcf6b0651a12a777bbd1f4aa6c0a7c213c"
+      url "https://dl.halgent.com/halgent/v0.0.48/halgent_0.0.48_linux_amd64.tar.gz"
+      sha256 "dbe528b9fe784230d82457f99adbd6e2c47dec3e18f085ffacaf778a510ddf9e"
     end
   end
 
